@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="AnyCPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Calcular salarios/Calcular salarios.vcxproj" Id="97e59ec4-a84f-4df8-861e-9a593beb3a79" />
+</Solution>
